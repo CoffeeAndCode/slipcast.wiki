@@ -1,0 +1,3 @@
+## Helpful Tips
+
+If BrowserSync does not reload when my source files change, check the console for errors. If there aren't any, make sure that the page you are rendering has an opening `<body>` tag, which is what it uses to attach extra javascript for live loading file content changes. If BrowserSync is working, you will see a message stating such flash in the top-right when you first visit the page.
